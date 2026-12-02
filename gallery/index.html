@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.11.9">
@@ -44,10 +44,13 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-47407c29e8f0cbb45854e90f85b31c93.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-aba47467c5ce98c37aa1a32452c6976a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-142919aaf127594e08a82a8300b1868c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-aba47467c5ce98c37aa1a32452c6976a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2efad668efc7c81752405c2ac5af1c7d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-6b8549457982e571f3dc76a7e0498c02.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2efad668efc7c81752405c2ac5af1c7d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/iconify-3.0.0/iconify-icon.min.js"></script>
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -67,12 +70,14 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Gallery – The International Fossil Coral and Reef Society">
-<meta property="og:image" content="https://ifcrs.org/_img/logo.png">
+<meta property="og:description" content="Photographs from the Society’s symposia. Select a photo to enlarge it.">
+<meta property="og:image" content="https://ifcrs.org/_img/twitter-card.png">
 <meta property="og:site_name" content="The International Fossil Coral and Reef Society">
-<meta property="og:image:height" content="3943">
-<meta property="og:image:width" content="4213">
+<meta property="og:image:height" content="1123">
+<meta property="og:image:width" content="1200">
 <meta name="twitter:title" content="Gallery – The International Fossil Coral and Reef Society">
-<meta name="twitter:image" content="https://ifcrs.org/_img/logo.png">
+<meta name="twitter:description" content="Photographs from the Society’s symposia. Select a photo to enlarge it.">
+<meta name="twitter:image" content="https://ifcrs.org/_img/twitter-card.png">
 <meta name="twitter:creator" content="@LewisAlanJones">
 <meta name="twitter:site" content="@fossil_reef">
 <meta name="twitter:card" content="summary_large_image">
@@ -131,10 +136,6 @@ ul.task-list li input[type="checkbox"] {
     </a>
     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-meetings">    
         <li>
-    <a class="dropdown-item" href="../meetings/2026-ecr-meeting/index.html">
- <span class="dropdown-text">5<sup>th</sup> Early Career Researcher Meeting</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="../meetings/2027-international-meeting/index.html">
  <span class="dropdown-text">15<sup>th</sup> International Meeting</span></a>
   </li>  
@@ -152,14 +153,21 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link active" href="../gallery/index.html" aria-current="page"> 
 <span class="menu-text">Gallery</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../resources/index.html"> 
-<span class="menu-text">Resources</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-resources" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Resources</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-resources">    
+        <li>
+    <a class="dropdown-item" href="../proceedings/index.html">
+ <span class="dropdown-text">Proceedings</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../proceedings/index.html"> 
-<span class="menu-text">Proceedings</span></a>
+        <li>
+    <a class="dropdown-item" href="../resources/index.html">
+ <span class="dropdown-text">Databases &amp; collections</span></a>
   </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="https://bsky.app/profile/ifcrs.bsky.social"> 
 <span class="menu-text"><iconify-icon role="img" inline="" icon="fa6-brands:bluesky" aria-label="Icon bluesky from fa6-brands Iconify.design set." title="Icon bluesky from fa6-brands Iconify.design set."></iconify-icon></span></a>
@@ -174,9 +182,6 @@ ul.task-list li input[type="checkbox"] {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
-  <div id="quarto-announcement" data-announcement-id="0551f4df1aecc82b8cf69af11f31d31e" class="alert alert-secondary hidden"><i class="bi bi-info-circle quarto-announcement-icon"></i><div class="quarto-announcement-content">
-<p><strong>Announcement:</strong> 15<sup>th</sup> International Fossil Coral and Reef Society Symposium, Toulouse – France, Sept.&nbsp;2027. <a href="../meetings/2027-international-meeting/index.html">More details…</a></p>
-</div><i class="bi bi-x-lg quarto-announcement-action"></i></div>
 </header>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
@@ -189,6 +194,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Gallery</h1>
+<p class="subtitle lead">Photographs from the Society’s symposia. Select a photo to enlarge it.</p>
 </div>
 
 
@@ -205,46 +211,53 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="chęciny-poland---2023" class="level3">
-<h3 class="anchored" data-anchor-id="chęciny-poland---2023">Chęciny, Poland - 2023</h3>
-<div class="grid">
-<div class="g-col-6">
-<p><img src="images/poland.jpg" class="img-fluid"></p>
-<p>Delegate group photo - 14<sup>th</sup> International Symposium Fossil Coral and Reef Society, 10–16 September 2023, European Centre for Geological Education, Poland. Photographs from Poland are <a href="https://fossilcoralreefs.com/?page_id=131">available here</a>.</p>
+<section id="chęciny-poland" class="level2 gallery-event">
+<h2 class="anchored" data-anchor-id="chęciny-poland"><span class="year">2023</span> Chęciny, Poland</h2>
+<div class="gallery-plates">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/poland.jpg" class="lightbox" data-gallery="poland" title="Delegates at the 14th International Symposium of the International Fossil Coral and Reef Society, 10–16 September 2023, European Centre for Geological Education. More photographs are available here."><img src="images/poland.jpg" class="img-fluid figure-img" alt="Group photo of the symposium delegates outdoors"></a></p>
+<figcaption>Delegates at the 14<sup>th</sup> International Symposium of the International Fossil Coral and Reef Society, 10–16 September 2023, European Centre for Geological Education. More photographs are <a href="https://fossilcoralreefs.com/?page_id=131">available here</a>.</figcaption>
+</figure>
 </div>
-<div class="g-col-6">
-<p><img src="images/brian.jpg" class="img-fluid"></p>
-<p>Brian Rosen awarded with the Henri Milne Edwards Medal for his major contributions on the study of fossil corals - September 2023, European Centre for Geological Education, Poland.</p>
-</div>
-</div>
-</section>
-<section id="modena-italy---2019" class="level3">
-<h3 class="anchored" data-anchor-id="modena-italy---2019">Modena, Italy - 2019</h3>
-<div class="grid">
-<div class="g-col-12">
-<p><img src="images/modena.jpeg" class="img-fluid"></p>
-<p>Delegate group photo - 13<sup>th</sup> International Symposium on Fossil Cnidaria and Porifera, 3–6 September 2019, Modena, Italy. Photographs and videos from Modena are <a href="https://www.13thfossilcnidaria.unimore.it/photo-gallery/">available here</a>.</p>
-</div>
-<div class="g-col-0">
-
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/brian.jpg" class="lightbox" data-gallery="poland" title="Brian Rosen receiving the Henri Milne Edwards Medal for his major contributions to the study of fossil corals."><img src="images/brian.jpg" class="img-fluid figure-img" alt="Brian Rosen holding the Henri Milne Edwards Medal"></a></p>
+<figcaption>Brian Rosen receiving the Henri Milne Edwards Medal for his major contributions to the study of fossil corals.</figcaption>
+</figure>
 </div>
 </div>
 </section>
-<section id="liège-belgium---2011" class="level3">
-<h3 class="anchored" data-anchor-id="liège-belgium---2011">Liège, Belgium - 2011</h3>
-<div class="grid">
-<div class="g-col-6">
-<p><img src="images/liege.jpeg" class="img-fluid"></p>
-<p>Delegate group photo - 11<sup>th</sup> International Symposium on Fossil Cnidaria and Porifera, 22–26 August 2011, Liège, Belgium.</p>
-</div>
-<div class="g-col-6">
-<p><img src="images/Jell_Debrenne2011.JPG" class="img-fluid"></p>
-<p>John Jell and Françoise Debrenne, both awarded with the Henri Milne Edwards Medal for their major contributions on the study of the fossil Cnidaria and Porifera - August 2011, Liège, Belgium.</p>
+<section id="modena-italy" class="level2 gallery-event">
+<h2 class="anchored" data-anchor-id="modena-italy"><span class="year">2019</span> Modena, Italy</h2>
+<div class="gallery-plates">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/modena.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Delegates at the 13th International Symposium on Fossil Cnidaria and Porifera, 3–6 September 2019. Photographs and videos from Modena are available here."><img src="images/modena.jpeg" class="img-fluid figure-img" alt="Group photo of the symposium delegates in Modena"></a></p>
+<figcaption>Delegates at the 13<sup>th</sup> International Symposium on Fossil Cnidaria and Porifera, 3–6 September 2019. Photographs and videos from Modena are <a href="https://www.13thfossilcnidaria.unimore.it/photo-gallery/">available here</a>.</figcaption>
+</figure>
 </div>
 </div>
-
-
 </section>
+<section id="liège-belgium" class="level2 gallery-event">
+<h2 class="anchored" data-anchor-id="liège-belgium"><span class="year">2011</span> Liège, Belgium</h2>
+<div class="gallery-plates">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/liege.jpeg" class="lightbox" data-gallery="liege" title="Delegates at the 11th International Symposium on Fossil Cnidaria and Porifera, 22–26 August 2011."><img src="images/liege.jpeg" class="img-fluid figure-img" alt="Group photo of the symposium delegates in Liège"></a></p>
+<figcaption>Delegates at the 11<sup>th</sup> International Symposium on Fossil Cnidaria and Porifera, 22–26 August 2011.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/Jell_Debrenne2011.JPG" class="lightbox" data-gallery="liege" title="John Jell and Françoise Debrenne, the first recipients of the Henri Milne Edwards Medal, awarded for their major contributions to the study of fossil Cnidaria and Porifera."><img src="images/Jell_Debrenne2011.JPG" class="img-fluid figure-img" alt="John Jell and Françoise Debrenne holding their medals"></a></p>
+<figcaption>John Jell and Françoise Debrenne, the first recipients of the Henri Milne Edwards Medal, awarded for their major contributions to the study of fossil Cnidaria and Porifera.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -754,13 +767,45 @@ ul.task-list li input[type="checkbox"] {
 <p>© Copyright 2026, IFCRS</p>
 </div>   
     <div class="nav-footer-center">
-<p><a href="mailto:info@ifcrs.org">Contact Us</a></p>
+<p><a href="mailto:info@ifcrs.org">info@ifcrs.org</a></p>
 </div>
     <div class="nav-footer-right">
 <p>The International Fossil Coral and Reef Society</p>
 </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
