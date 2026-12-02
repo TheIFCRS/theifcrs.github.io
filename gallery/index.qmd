@@ -1,65 +1,45 @@
 ---
 title: "Gallery"
+subtitle: "Photographs from the Society's symposia. Select a photo to enlarge it."
+lightbox: true
 ---
 
-### Chęciny, Poland - 2023
+::::: {.gallery-event}
 
-::: {.grid}
+## [2023]{.year} Chęciny, Poland
 
-::: {.g-col-6}
+:::: {.gallery-plates}
 
-![](images/poland.jpg)
+![Delegates at the 14^th^ International Symposium of the International Fossil Coral and Reef Society, 10–16 September 2023, European Centre for Geological Education. More photographs are [available here](https://fossilcoralreefs.com/?page_id=131).](images/poland.jpg){fig-alt="Group photo of the symposium delegates outdoors" group="poland"}
 
-Delegate group photo - 14^th^ International Symposium Fossil Coral and Reef Society, 10--16 September 2023, European Centre for Geological Education, Poland. Photographs from Poland are [available here ](https://fossilcoralreefs.com/?page_id=131).
+![Brian Rosen receiving the Henri Milne Edwards Medal for his major contributions to the study of fossil corals.](images/brian.jpg){fig-alt="Brian Rosen holding the Henri Milne Edwards Medal" group="poland"}
 
-:::
+::::
 
-::: {.g-col-6}
+:::::
 
-![](images/brian.jpg)
+::::: {.gallery-event}
 
-Brian Rosen awarded with the Henri Milne Edwards Medal for his major contributions on the study of fossil corals - September 2023, European Centre for Geological Education, Poland.
+## [2019]{.year} Modena, Italy
 
-:::
+:::: {.gallery-plates}
 
-:::
+![Delegates at the 13^th^ International Symposium on Fossil Cnidaria and Porifera, 3–6 September 2019. Photographs and videos from Modena are [available here](https://www.13thfossilcnidaria.unimore.it/photo-gallery/).](images/modena.jpeg){fig-alt="Group photo of the symposium delegates in Modena"}
 
-### Modena, Italy - 2019
+::::
 
-::: {.grid}
+:::::
 
-::: {.g-col-12}
+::::: {.gallery-event}
 
-![](images/modena.jpeg)
+## [2011]{.year} Liège, Belgium
 
-Delegate group photo - 13^th^ International Symposium on Fossil Cnidaria and Porifera, 3--6 September 2019, Modena, Italy. Photographs and videos from Modena are [available here](https://www.13thfossilcnidaria.unimore.it/photo-gallery/).
+:::: {.gallery-plates}
 
-:::
+![Delegates at the 11^th^ International Symposium on Fossil Cnidaria and Porifera, 22–26 August 2011.](images/liege.jpeg){fig-alt="Group photo of the symposium delegates in Liège" group="liege"}
 
-::: {.g-col-0}
+![John Jell and Françoise Debrenne, the first recipients of the Henri Milne Edwards Medal, awarded for their major contributions to the study of fossil Cnidaria and Porifera.](images/Jell_Debrenne2011.JPG){fig-alt="John Jell and Françoise Debrenne holding their medals" group="liege"}
 
-:::
+::::
 
-:::
-
-### Liège, Belgium - 2011
-
-::: {.grid}
-
-::: {.g-col-6}
-
-![](images/liege.jpeg)
-
-Delegate group photo - 11^th^ International Symposium on Fossil Cnidaria and Porifera, 22--26 August 2011, Liège, Belgium.
-
-:::
-
-::: {.g-col-6}
-
-![](images/Jell_Debrenne2011.JPG)
-
-John Jell and Françoise Debrenne, both awarded with the Henri Milne Edwards Medal for their major contributions on the study of the fossil Cnidaria and Porifera - August 2011, Liège, Belgium.
-
-:::
-
-:::
+:::::

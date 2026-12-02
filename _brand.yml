@@ -5,7 +5,7 @@ meta:
 logo:
   images:
     ifcrs-logo:
-      path: images/logo-ifcrs.png
+      path: _img/logo.png
       alt: IFCRS logo, a red ring with black radiating coral-like shards and the letters IFCRS
   small: ifcrs-logo
   medium: ifcrs-logo

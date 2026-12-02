@@ -3,12 +3,6 @@ project:
   output-dir: docs
 
 website:
-  announcement:
-    icon: info-circle
-    dismissable: true
-    content: "**Announcement:** 15^th^ International Fossil Coral and Reef Society Symposium, Toulouse – France, Sept. 2027. [More details...](/meetings/2027-international-meeting/index.qmd)"
-    type: secondary
-    position: below-navbar
   page-navigation: false
   search: false
   title: "The International Fossil Coral and Reef Society"
@@ -16,9 +10,9 @@ website:
   site-url: https://ifcrs.org
   repo-url: https://github.com/TheIFCRS/theifcrs.github.io
   open-graph:
-    image: "/_img/logo.png"
+    image: "/_img/twitter-card.png"
   twitter-card:
-    image: "/_img/logo.png"
+    image: "/_img/twitter-card.png"
     creator: "@LewisAlanJones"
     site: "@fossil_reef"
   favicon: "/_img/logo.png"
@@ -42,8 +36,6 @@ website:
              text: Membership
       - text: Meetings
         menu:
-           - href: meetings/2026-ecr-meeting/index.qmd
-             text: "5^th^ Early Career Researcher Meeting"
            - href: meetings/2027-international-meeting/index.qmd
              text:  "15^th^ International Meeting"
            - href: meetings/past/index.qmd
@@ -52,22 +44,26 @@ website:
         text: News
       - href: gallery/index.qmd
         text: Gallery
-      - href: resources/index.qmd
-        text: Resources
-      - href: proceedings/index.qmd
-        text: Proceedings
+      - text: Resources
+        menu:
+           - href: proceedings/index.qmd
+             text: Proceedings
+           - href: resources/index.qmd
+             text: Databases & collections
       - text: "{{< iconify fa6-brands:bluesky >}}"
         href: https://bsky.app/profile/ifcrs.bsky.social
         aria-label: "Bluesky"
       - text: "{{< iconify clarity:email-solid >}}"
         href: "mailto:info@ifcrs.org"
+        aria-label: "Email the Society"
 
   page-footer:
     border: true
     right: "The International Fossil Coral and Reef Society"
     left: "&copy; Copyright 2026, IFCRS"
-    center: "<a href='mailto:info@ifcrs.org'>Contact Us</a>"
-    background: "lightgrey"
+    center: "<a href='mailto:info@ifcrs.org'>info@ifcrs.org</a>"
+
+lang: en-GB
 
 format:
   html:

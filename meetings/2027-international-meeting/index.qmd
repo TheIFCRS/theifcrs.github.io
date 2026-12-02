@@ -213,7 +213,7 @@ We are currently working on the detailed programmes for two field trips, each il
 - Pre-symposium field trip (2 days): Cambrian to Eocene reefs and corals in the Montagne Noire and Corbières 
 - Post-symposium field trip (2 days): Mesozoic and Cenozoic reefs and corals of the Aquitaine Basin
 
-![Geological Map of SW France](_img/geology-sw-france.png){.center-img width="75%"}
+![Geological Map of SW France](_img/geology-sw-france.jpg){.center-img width="75%"}
 
 # Social events
 
@@ -230,9 +230,9 @@ Registration will start on 1^st^ February 2027. The registration fee will includ
 
 # Partners and sponsors
 
-- Université de Toulouse: [https://utoulouse.fr](www.utoulouse.fr)
-- Observatoire Midi-Pyrénées: [https://www.omp.eu](www.omp.eu)
-- Géosciences Environnement Toulouse: [https://www.get.omp.eu](www.get.omp.eu)
+- Université de Toulouse: [utoulouse.fr](https://www.utoulouse.fr)
+- Observatoire Midi-Pyrénées: [omp.eu](https://www.omp.eu)
+- Géosciences Environnement Toulouse: [get.omp.eu](https://www.get.omp.eu)
 
 # Organisers 
 

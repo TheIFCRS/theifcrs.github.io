@@ -4,9 +4,9 @@ title: "5th Early Career Researcher Symposium of The International Fossil Coral 
 
 📆 19 November 2026 | Online
 
-## Registration
-
-Registration for ECRS2026 is now open! **[Please click here to register.](https://gatech.zoom.us/meeting/register/HvT7awR2Rl6bGrGTOBZwxQ)**
+::: {.callout-note}
+This symposium has now taken place. Thank you to all speakers, organisers, and attendees who made ECRS2026 a success!
+:::
 
 ## About the symposium
 
@@ -23,3 +23,5 @@ We look forward to providing a meeting programme with an abstract booklet and fo
 On behalf of the organising committee, we are excited to see many of you there! If you have any questions, you can contact the ECRS2026 committee at [ifcrs.ecrs.2026@gmail.com](mailto:ifcrs.ecrs.2026@gmail.com).
 
 Alison Cribb, Amanda Godbold, Jood Al Aswad, and Claire Williams 🪸
+
+[Back to Past Meetings](../index.qmd){.brand-button}
