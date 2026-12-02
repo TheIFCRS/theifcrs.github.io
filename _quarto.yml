@@ -42,8 +42,6 @@ website:
              text: Membership
       - text: Meetings
         menu:
-           - href: meetings/2026-ecr-meeting/index.qmd
-             text: "5^th^ Early Career Researcher Meeting"
            - href: meetings/2027-international-meeting/index.qmd
              text:  "15^th^ International Meeting"
            - href: meetings/past/index.qmd
