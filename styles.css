@@ -1,24 +1,35 @@
 /* IFCRS site styles.
-   Colours come from _brand.yml. Quarto exposes each palette entry as a
-   --brand-<name> CSS variable (ifcrs-red, ifcrs-black, red-dark, red-tint,
-   grey-light, grey-mid, reef-teal), with the original hex values as
-   fallbacks if a variable is missing. Fonts (Jost, Source Serif 4, Fira Code)
-   are loaded and applied by _brand.yml, so no font-family overrides are
-   needed here. */
+   Colours and fonts come from _brand.yml; Quarto exposes each palette entry
+   as --brand-<name>. The short tokens below alias those so the rest of the
+   file reads clearly. Hex values are fallbacks if a variable is missing. */
+
+:root {
+  --red: var(--brand-ifcrs-red, #E63B17);
+  --red-dark: var(--brand-red-dark, #B22C0F);
+  --red-deep: #8C230C;
+  --red-tint: var(--brand-red-tint, #FBE9E4);
+  --ink: var(--brand-ifcrs-black, #111111);
+  --paper: var(--brand-grey-light, #F4F2F0);
+  --muted: var(--brand-grey-mid, #6B6B6B);
+  --rule: rgba(17, 17, 17, 0.16);
+
+  --sans: "Jost", system-ui, sans-serif;
+  --serif: "Source Serif 4", Georgia, serif;
+
+  /* One corner radius for the whole site: crisp, like a printed plate. */
+  --radius: 2px;
+  --measure: 68ch;
+}
 
 /* ---------- Base ---------- */
 
-/* Link colour comes from _brand.yml (red-dark). */
-a {
-  font-weight: 300;
-}
-
-/* Full-bleed panels extend past the page edge, so clip the horizontal
-   overflow they would otherwise cause. */
+/* Full-bleed panels extend past the page edge; clip the overflow. */
 body {
   overflow-x: clip;
 }
 
+#quarto-content,
+#quarto-document-content,
 main.content {
   margin-top: 0;
   padding-top: 0;
@@ -28,110 +39,192 @@ main.content {
   padding-top: 0;
 }
 
-/* Justified text only on wider screens, and only for paragraphs in the main
-   content (a blanket `div` rule would also justify the navbar, grids and
-   captions). hyphens: auto needs `lang: en-GB` in _quarto.yml. */
-@media (min-width: 768px) {
-  main.content p {
-    text-align: justify;
-    hyphens: auto;
-  }
+/* Links inside running text get a soft underline so they can be found
+   without relying on colour alone. */
+main.content p a:not(.brand-button),
+main.content li a:not(.brand-button),
+main.content td a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--red-dark) 35%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+main.content p a:not(.brand-button):hover,
+main.content li a:not(.brand-button):hover,
+main.content td a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Long-form reading text (history, news posts with a byline) is set in the
+   serif; everything around it stays in Jost. */
+.prose,
+main.content:has(.quarto-title-meta-heading) {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  line-height: 1.65;
+}
+
+.prose p,
+main.content:has(.quarto-title-meta-heading) p {
+  max-width: var(--measure);
+}
+
+main.content:has(.quarto-title-meta-heading) .quarto-title-meta,
+main.content:has(.quarto-title-meta-heading) figcaption,
+main.content:has(.quarto-title-meta-heading) .figure-caption,
+main.content:has(.quarto-title-meta-heading) .brand-button,
+.prose figcaption {
+  font-family: var(--sans);
+}
+
+/* Section break: the radiating septa from the logo instead of a plain line. */
+main.content hr {
+  border: 0;
+  height: 2rem;
+  margin: 2.5rem auto;
+  opacity: 1;
+  background: url("_img/septa.svg") center / contain no-repeat;
+}
+
+/* ---------- Page titles ---------- */
+
+.title {
+  font-size: clamp(2.25rem, 6vw, 4.25rem);
+  font-weight: 300;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: var(--red-dark);
+  margin-bottom: 0.4em;
+}
+
+#title-block-header {
+  margin: 0;
+}
+
+/* Only pages with a visible title need room above it; the home page has
+   an empty title block. */
+#title-block-header:has(h1) {
+  margin-top: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Banner titles (the symposium page) sit flush under the navbar. */
+#title-block-header:has(.quarto-title-banner) {
+  margin-top: 0;
+}
+
+#title-block-header .subtitle {
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+
+.quarto-title-banner {
+  background-size: cover;
+  background-position: center;
+  padding-block: clamp(3rem, 10vw, 7rem);
+  margin-bottom: 0;
+}
+
+.quarto-title-meta-heading {
+  margin-top: 1.5rem;
+}
+
+.quarto-title-meta-contents {
+  margin-bottom: 1.5rem;
+}
+
+/* Small caps label used above headings: "Next symposium", etc. */
+.kicker {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--red-dark);
 }
 
 /* ---------- Navbar ---------- */
 
 .navbar {
   border: none;
-  border-bottom: 4px solid var(--brand-ifcrs-red, #E63B17) !important;
+  border-bottom: 3px solid var(--red) !important;
 }
 
-.navbar-brand {
-  font-size: 1em;
-}
-
-/* clamp() keeps the logo between sensible limits on phones and large screens. */
 .navbar-brand > img {
-  max-height: clamp(2rem, 5vw, 3.5rem);
+  max-height: clamp(2rem, 5vw, 3.25rem);
 }
 
 .nav-link {
-  font-size: 1em;
   font-weight: 400;
 }
 
-/* ---------- Buttons ---------- */
-/* White on the logo red (#E63B17) is about 4.2:1, below the 4.5:1 AA minimum
-   for 16px text. red-dark (#B22C0F) is about 6.4:1 and still reads as the
-   same red, so buttons use it. */
+/* The full society name doesn't fit beside the menu button on phones; the
+   logo already reads "IFCRS". */
+@media (max-width: 575.98px) {
+  .navbar-title {
+    display: none;
+  }
+}
 
+/* ---------- Footer ---------- */
+
+.nav-footer {
+  background: var(--ink);
+  color: rgba(255, 255, 255, 0.75);
+  border-top: 3px solid var(--red) !important;
+  font-size: 0.85rem;
+}
+
+.nav-footer a {
+  color: #fff;
+}
+
+/* ---------- Buttons ---------- */
+/* White on the logo red is ~4.2:1, under AA for body text, so buttons use
+   red-dark (~6.4:1). */
+
+.brand-button,
 .button,
 #submit {
   display: inline-block;
-  background-color: var(--brand-red-dark, #B22C0F);
-  border: 2px solid;
-  color: #fff;
-  text-align: center;
-  text-decoration: none;
-}
-
-.button {
-  display: inline-block;
-  margin-top: 0.5rem;
-  margin-bottom: 0.5rem;
-  padding: 0.65rem 1.5rem;
-  background: var(--brand-red-dark, #B22C0F);
-  color: #fff;
+  margin: 0.5rem 0.4rem 0.5rem 0;
+  padding: 0.6rem 1.3rem;
+  border: 2px solid var(--red-dark);
+  border-radius: var(--radius);
+  background: var(--red-dark);
+  color: #fff !important;
+  font-family: var(--sans);
+  font-size: 1rem;
   font-weight: 600;
-  text-decoration: none;
-  border-radius: 8px;
-}
-
-#submit {
-  font-size: 24px;
+  line-height: 1.3;
+  text-decoration: none !important;
   cursor: pointer;
 }
 
+.brand-button:hover,
 .button:hover,
 #submit:hover {
-  background: #8C230C;
-  color: #fff;
+  background: var(--red-deep);
+  border-color: var(--red-deep);
 }
 
-/* Dark outline: a light ring is nearly invisible against the white page. */
+/* Secondary: outlined. */
+.brand-button.quiet {
+  background: transparent;
+  color: var(--red-dark) !important;
+}
+
+.brand-button.quiet:hover {
+  background: var(--red-tint);
+}
+
+.brand-button:focus-visible,
 .button:focus-visible,
-#submit:focus-visible,
-a.brand-button:focus-visible {
-  outline: 3px solid var(--brand-ifcrs-black, #111111);
+#submit:focus-visible {
+  outline: 3px solid var(--ink);
   outline-offset: 2px;
-}
-
-a.brand-button {
-  display: inline-block;
-  margin-top: 0.5rem;
-  margin-bottom: 0.5rem;
-  padding: 0.65rem 1.5rem;
-  background: var(--brand-red-dark, #B22C0F);
-  color: #fff;
-  font-weight: 600;
-  text-decoration: none;
-  border-radius: 4px;
-}
-
-a.brand-button:hover {
-  background: #8C230C;
-  color: #fff;
-}
-
-button {
-  display: inline-block;
-  margin-top: 0.5rem;
-  margin-bottom: 0.5rem;
-  padding: 0.65rem 1.5rem;
-  background: var(--brand-red-dark, #B22C0F);
-  color: #fff;
-  font-weight: 600;
-  text-decoration: none;
-  border-radius: 8px;
 }
 
 /* ---------- Figures ---------- */
@@ -139,343 +232,610 @@ button {
 figcaption,
 .figure-caption {
   margin-top: 0.5rem;
-  text-align: center;
-  color: var(--brand-grey-mid, #6B6B6B);
-  font-size: 0.9rem;
-  font-weight: 600;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
 }
 
 .center-img {
   display: block;
-  margin-left: auto;
-  margin-right: auto;
+  margin-inline: auto;
 }
 
-/* ---------- Title banner ---------- */
-
-.quarto-title-banner {
-  background-size: cover;
-  background-position: center;
-  padding-block: clamp(4rem, 12vw, 9rem);
+/* Images sized to a percentage on desktop are too small on a phone. */
+@media (max-width: 767.98px) {
+  img.center-img,
+  .center-img img {
+    width: 100% !important;
+  }
 }
 
-.quarto-title-banner,
-#title-block-header {
-  margin-bottom: 0;
+/* ---------- Panels (full-bleed bands) ---------- */
+
+.panel {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
 }
 
-.quarto-title-banner h1.title,
-.quarto-title-banner .subtitle {
-  display: block;
-  width: fit-content;
-  max-width: 100%;
+.panel-light,
+.panel-dark {
+  position: relative;
+  isolation: isolate;
+}
+
+.panel-light::before,
+.panel-dark::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  z-index: -1;
+}
+
+/* A titled page already has room under its heading. */
+#title-block-header + .panel {
+  padding-top: 0.5rem;
+}
+
+/* Two plain panels in a row shouldn't double their spacing. */
+.panel:not(.panel-light) + .panel:not(.panel-light) {
+  padding-top: 0;
+}
+
+.panel-light::before { background: var(--paper); }
+.panel-dark::before  { background: var(--ink); }
+.panel-dark          { color: #fff; }
+
+.panel > h1,
+.panel > h2,
+.panel .section > h1 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.panel > h1::before,
+.panel .section > h1::before {
+  content: "";
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  background: url("_img/septa.svg") center / contain no-repeat;
+}
+
+/* ---------- Home ---------- */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.hero .lead p {
+  font-family: var(--serif);
+  font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+  font-style: italic;
+  line-height: 1.35;
+  color: var(--ink);
+  max-width: 34ch;
+}
+
+.hero-text > p {
+  max-width: var(--measure);
+}
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero .specimen {
+    max-width: 22rem;
+  }
+}
+
+/* A specimen shown like a plate in a monograph: photo, hairline frame,
+   label underneath with plate number, italic genus and a short note. */
+.specimen {
   margin: 0;
-  color: var(--brand-ifcrs-black);
 }
 
-.quarto-title-banner h1.title {
-  font-size: clamp(1.7rem, 4vw, 2.8rem);
-  line-height: 1.15;
+.specimen img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  outline: 1px solid var(--rule);
+  outline-offset: 6px;
+  background: #ddd;
 }
 
-.quarto-title-banner .subtitle {
-  margin-top: 0.5rem;
-  font-size: clamp(1rem, 2vw, 1.2rem);
+.specimen figcaption {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 0.75rem;
+  margin-top: 1.1rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--ink);
+  color: var(--ink);
+  font-size: 0.85rem;
+  text-align: left;
 }
 
-.quarto-title-meta-heading {
-  margin-top: 2.5rem;
+.specimen .plate-no {
+  grid-row: span 2;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--red-dark);
+  letter-spacing: 0.04em;
 }
 
-.quarto-title-meta-contents {
-  margin-bottom: 2.5rem;
+.specimen .genus {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1rem;
 }
 
-.title {
-  font-size: clamp(4.5rem, 4vw, 2.8rem);
-  font-weight: 300;
-  line-height: 1.5;
-  color: var(--brand-red-dark);
-  padding-top: 0rem;
-  padding-bottom: 0rem;
+.specimen .note {
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
 }
 
-/* ---------- Cards ---------- */
+/* Next symposium strip */
+.next-meeting {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2rem 4rem;
+  align-items: start;
+}
+
+.next-meeting h2 {
+  margin-top: 0;
+  border-bottom: 0;
+  padding-bottom: 0;
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 500;
+}
+
+.next-meeting dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0;
+  margin: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.next-meeting dt,
+.next-meeting dd {
+  margin: 0;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.next-meeting dt {
+  padding-right: 1.5rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .next-meeting {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- News listing cards ---------- */
+
+.quarto-listing-container-grid {
+  gap: 2rem 1.75rem;
+}
+
 .quarto-grid-item.card {
-  border: 4px solid var(--brand-red-dark);
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 0;
+  border-top: 3px solid var(--ink);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
-.quarto-grid-item.card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+.quarto-grid-item .card-img-top {
+  margin-top: 0.9rem;
 }
 
-/* Images: fill the space and crop neatly */
-.quarto-grid-item .card-img-top img {
+.quarto-grid-item .card-img-top img,
+.quarto-grid-item .card-img-top .listing-item-img-placeholder {
   width: 100%;
   object-fit: cover;
+  border-radius: var(--radius);
 }
 
-/* Typography */
+.quarto-grid-item .card-body {
+  padding: 0.9rem 0 0;
+}
+
 .quarto-grid-item .listing-title {
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   font-weight: 600;
+  line-height: 1.25;
   margin-bottom: 0.4rem;
 }
 
-.quarto-grid-item .listing-description {
-  font-size: 0.75rem;
-  opacity: 0.8;
-}
-
-.quarto-grid-item .listing-author {
-  font-size: 0.75rem;
-  opacity: 0.8;
-}
-
-.quarto-grid-item .listing-date {
-  font-size: 0.75rem;
-  opacity: 0.8;
-}
-
-/* Remove link underline across the whole card */
 a.quarto-grid-link,
 a.quarto-grid-link:hover {
   text-decoration: none;
   color: inherit;
 }
 
-/* Category pills */
-.listing-categories .listing-category {
-  border-radius: 999px;
-  padding: 0.1rem 0.6rem;
-  font-size: 0.75rem;
+a.quarto-grid-link:hover .listing-title {
+  text-decoration: underline;
+  text-decoration-color: var(--red);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
 }
 
-/* Spacing between cards */
-.quarto-listing-container-grid {
-  gap: 1.5rem;
+.quarto-grid-item .listing-description {
+  font-size: 0.88rem;
+  color: var(--muted);
+  text-align: left;
 }
 
-/* ---------- Home page ---------- */
-
-/* Scoped to .home so other pages that use .grid are unaffected. */
-.home .grid {
-  column-gap: 3rem;
-  row-gap: 2rem;
-  align-items: start;
-  margin-top: 2rem;
+.quarto-grid-item .card-attribution {
+  padding: 0.6rem 0 0;
 }
 
-.home .grid p {
-  max-width: 68ch;
+.quarto-grid-item .listing-author,
+.quarto-grid-item .listing-date {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 
-.home .grid img {
-  border-radius: 4px;
+.quarto-grid-item .listing-date {
+  color: var(--red-dark);
+  font-variant-numeric: tabular-nums;
 }
 
-.lead p {
-  font-size: 1.75rem;
-  font-weight: 600;
-  line-height: 1.15;
-  color: var(--brand-ifcrs-black, #111111);
+/* ---------- Past meetings: stratigraphic column ---------- */
+/* Each meeting is a bed; the newest sits on top, as in a measured section.
+   International symposia are thick limestone beds, ECR symposia thin
+   silt layers, and the planned meeting is an outline not yet deposited. */
+
+.strata-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  margin-bottom: 1.75rem;
+  font-size: 0.85rem;
+  color: var(--muted);
 }
 
-section#upcoming-events {
-  margin-top: 3rem;
+.strata-key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
-.events {
-  display: grid;
-  gap: 1rem;
-  max-width: 40rem;
-}
-
-.event {
-  border-left: 4px solid var(--brand-red-dark, #B22C0F);
-  padding: 0.25rem 0 0.25rem 1rem;
-}
-
-.event p {
-  margin: 0;
-}
-
-/* ---------- Panels ---------- */
-
-.panel {
-  font-size: 1.25rem;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 4rem 0rem;
-  min-height: 100vh;
-}
-
-.hero,
-.panel-light,
-.panel-dark {
-  position: relative;
-  isolation: isolate;   /* keeps the ::before behind the panel's content */
-}
-
-/* Full-bleed background: a viewport-wide layer centred on the panel, so the
-   content stays in its column while the colour or image runs edge to edge. */
-.hero::before,
-.panel-light::before,
-.panel-dark::before {
+.strata-key span::before {
   content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 100vw;
-  transform: translateX(-50%);
-  z-index: -1;
+  width: 1.6rem;
+  height: 0.9rem;
+  border: 1px solid var(--ink);
 }
 
-.panel-light::before { background: var(--brand-grey-light, #EDEDED); }
-.panel-dark::before  { background: var(--brand-grey-mid, #6B6B6B); }
+.strata-key .key-intl::before { background: url("_img/strata-limestone.svg"); }
+.strata-key .key-ecr::before  { background: url("_img/strata-silt.svg"); }
+.strata-key .key-next::before { border-style: dashed; }
 
-.panel-dark {
-  color: #fff;
+.strata {
+  max-width: 52rem;
+  border-bottom: 2px solid var(--ink);
 }
 
-/* ---------- Hero ---------- */
-/* Photo with a white wash that fades from 50% to solid white, with a grey
-   fallback if the image is missing. Text is dark, since the wash is light. */
-
-.hero-img {
-  display: flex;
-  flex-direction: column;
-}
-
-.hero-img::before {
-  bottom: -1px;   /* overlaps the next panel by 1px to avoid a hairline seam */
-  background-color: var(--brand-grey-light, #F3F2F0);
-  background-image:
-    /* eased fade into the colour of the panel below */
-    linear-gradient(
-      to left,
-      color-mix(in srgb, var(--brand-grey-light, #F3F2F0)   50%, transparent) 40%,
-      color-mix(in srgb, var(--brand-grey-light, #F3F2F0)  95%, transparent) 90%,
-      var(--brand-grey-light) 50%
-    ),
-    /* light, even wash over the whole photo */
-    url("_img/facosites-tp.png");
-  background-position: right;
-  background-size: 60%;
-  background-repeat: no-repeat;
-}
-
-/* Remove the gap between the navbar and the first panel. */
-#quarto-content,
-#quarto-document-content,
-main.content {
-  margin: 0;
-  padding: 0;
-}
-
-/* ---------- Cards ---------- */
-
-.cards {
+.stratum {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: 4.5rem 3.25rem minmax(0, 1fr);
+  column-gap: 1.25rem;
+  align-items: stretch;
 }
 
-.card-item img {
+.stratum::before {
+  content: "";
+  grid-column: 2;
+  grid-row: 1;
+  border-inline: 2px solid var(--ink);
+  border-top: 1px solid var(--ink);
+  background: url("_img/strata-limestone.svg");
+}
+
+.stratum > p:first-child {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+  padding-top: 0.7rem;
+  text-align: right;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.stratum-body {
+  grid-column: 3;
+  grid-row: 1;
+  padding-block: 0.7rem 0.9rem;
+  min-height: 5.25rem;
+}
+
+.stratum-body p {
+  margin: 0;
+}
+
+.stratum-body .where {
+  font-weight: 600;
+}
+
+.stratum-body .what {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.stratum.ecr::before {
+  background: url("_img/strata-silt.svg");
+}
+
+.stratum.ecr .stratum-body {
+  min-height: 3rem;
+  padding-block: 0.45rem 0.55rem;
+}
+
+.stratum.ecr > p:first-child {
+  padding-top: 0.45rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.stratum.upcoming::before {
+  background: none;
+  border: 2px dashed var(--ink);
+  border-bottom: 0;
+}
+
+.stratum.upcoming > p:first-child {
+  color: var(--red-dark);
+}
+
+@media (max-width: 575.98px) {
+  .stratum {
+    grid-template-columns: 3rem 1.4rem minmax(0, 1fr);
+    column-gap: 0.75rem;
+  }
+}
+
+/* ---------- Council ---------- */
+
+.members {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 2.5rem 2rem;
+}
+
+.member {
+  border-top: 3px solid var(--ink);
+  padding-top: 1rem;
+}
+
+.member-photo p {
+  margin: 0;
+}
+
+.member-photo img {
+  display: block;
   width: 100%;
-  border-radius: 4px;
-}
-
-/* Space between council members */
-.panel .columns {
-  margin-bottom: 1.5rem;
-}
-
-/*---- council
-/* Stack of cards */
-.panel .members {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-}
-
-/* One card per member: photo left, text right */
-.panel .member {
-  display: grid;
-  grid-template-columns: 140px 1fr;
-  gap: 1.5rem;
-  align-items: start;
-  padding: 1.5rem;
-  border: 1px solid rgba(128, 128, 128, 0.25);
-  border-left: 5px solid var(--brand-red-dark, #B22C0F);
-  border-radius: 10px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
-}
-
-/* Circular, cropped photos of a consistent size */
-.panel .member-photo p {
-  margin: 0;
-}
-
-.panel .member-photo img {
-  width: 140px;
-  height: 140px;
+  aspect-ratio: 1;
   object-fit: cover;
-  border-radius: 50%;
-  display: block;
+  border-radius: var(--radius);
 }
 
-/* Name, role, bio */
-.panel .member-body p {
-  margin: 0 0 0.6rem;
+.member-body {
+  margin-top: 0.9rem;
 }
 
-.panel .member-name {
+.member-body > p {
+  margin: 0 0 0.25rem;
+}
+
+.member-name {
   display: block;
-  font-size: 1.25rem;
-  font-weight: 700;
+  font-size: 1.2rem;
+  font-weight: 600;
   line-height: 1.2;
 }
 
-.panel .member-role {
+.member-role {
   display: block;
-  font-size: 0.85rem;
+  font-size: 0.74rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--brand-red-dark, #B22C0F);
+  color: var(--red-dark);
 }
 
-.panel .member-body p:last-child {
-  margin-bottom: 0;
+.member details {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.member summary {
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.member summary:hover {
+  color: var(--ink);
+}
+
+.member details[open] summary {
+  margin-bottom: 0.5rem;
+}
+
+.member details p {
   line-height: 1.6;
 }
 
-/* Narrow screens: photo on top, centred, text underneath */
-@media (max-width: 640px) {
-  .panel .member {
+/* ---------- Gallery ---------- */
+
+.gallery-event {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: 1rem 2rem;
+  padding-block: 2rem;
+  border-top: 1px solid var(--rule);
+}
+
+.gallery-event > h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.gallery-event > h2 .year {
+  display: block;
+  font-size: 2.2rem;
+  font-weight: 300;
+  color: var(--red-dark);
+  line-height: 1;
+  margin-bottom: 0.3rem;
+}
+
+.gallery-plates {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 1.75rem;
+}
+
+.gallery-plates img {
+  width: 100%;
+  border-radius: var(--radius);
+}
+
+.gallery-plates figcaption {
+  text-align: left;
+}
+
+@media (max-width: 700px) {
+  .gallery-event {
     grid-template-columns: 1fr;
-    justify-items: center;
-    padding: 1.25rem;
   }
+}
 
-  .panel .member-photo img {
-    width: 120px;
-    height: 120px;
-  }
+/* ---------- Forms (membership) ---------- */
 
-  .panel .member-body {
-    width: 100%;
-  }
+.member-form {
+  max-width: 46rem;
+}
 
-  .panel .member-name,
-  .panel .member-role {
-    text-align: center;
+.member-form fieldset {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+  margin: 0 0 2rem;
+  padding: 1.25rem 0 0;
+  border: 0;
+  border-top: 3px solid var(--ink);
+}
+
+.member-form legend {
+  /* Floating the legend makes it a grid item, so it can span the row. */
+  float: left;
+  grid-column: 1 / -1;
+  width: 100%;
+  margin-bottom: 0.25rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--red-dark);
+}
+
+.member-form .field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.member-form .field.wide {
+  grid-column: 1 / -1;
+}
+
+.member-form label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.member-form .hint {
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.member-form input[type="text"],
+.member-form input[type="email"],
+.member-form input[type="url"],
+.member-form select {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid rgba(17, 17, 17, 0.35);
+  border-radius: var(--radius);
+  background: #fff;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.member-form input:focus-visible,
+.member-form select:focus-visible {
+  outline: 2px solid var(--red-dark);
+  outline-offset: 1px;
+  border-color: var(--red-dark);
+}
+
+.member-form .consent {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  font-weight: 400;
+}
+
+.member-form .consent input {
+  margin-top: 0.35rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--red-dark);
+}
+
+@media (max-width: 600px) {
+  .member-form fieldset {
+    grid-template-columns: 1fr;
   }
+}
+
+/* ---------- Resources ---------- */
+
+.treatise li {
+  margin-bottom: 0.6rem;
+}
+
+.treatise .meta {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--muted);
 }

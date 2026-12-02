@@ -1,5 +1,5 @@
 ---
-title: "Resources"
+title: "Databases & collections"
 ---
 
 ### Databases
@@ -24,26 +24,35 @@ title: "Resources"
 
 [The database](http://archaeocyatha.infosyslab.fr) contains data on 307 genera with systematics information and types pictures. The taxa are described by 122 descriptors of which 87 are morphological, 8 pertain to stratigraphy and geography and the remaining 27 are taken from traditional classification. Descriptors and states are defined and illustrated. They are included inside a website in three parts with different types of information. The first is with general information about Archaeocyatha with an introduction; their role in Cambrian system, their morphology and a bibliography. The second part is about the database. It contains general remarks on its structure and some exports: list of genera and their detailed sheets, list of descriptors, list of groups of descriptors and the base properties. The third and last part concerns the interactive key and its tools: user guide, matching terminologies and glossary.
 
-### Treatise
+### Treatise on Invertebrate Paleontology
 
-Treatise Online no. 149: Part F, Revised, Volume 2, Chapter 16: [Systematic descriptions of the Scleractinia family Fungiacyathidae](https://doi.org/10.17161/to.vi.15389)	R. C. Baron-Szabo, S. D. Cairns, Jarosław Stolarski	Treatise - Article	2021
+Recent chapters of the revised Part F (Coelenterata) published in *Treatise Online*:
 
-Treatise Online no. 144: Part F, Revised, Volume 2, Chapter 15: [Systematic descriptions of the Scleractinia family Negoporitidae](https://doi.org/10.17161/to.vi.15112)	R. C. Baron-Szabo	Treatise - Article	2021
+::: {.treatise}
+-   [Systematic descriptions of the Scleractinia family Fungiacyathidae](https://doi.org/10.17161/to.vi.15389)  
+    [R. C. Baron-Szabo, S. D. Cairns, Jarosław Stolarski (2021). *Treatise Online* no. 149: Part F, Revised, Volume 2, Chapter 16.]{.meta}
 
-Treatise Online no. 119: Part F, Revised, Volume 2, Chapter 14: [Systematic descriptions of the Scleractinia family Dendrophylliidae](https://doi.org/10.17161/to.v0i0.9825)	R. C. Baron-Szabo, Stephen D. Cairns	Treatise - Article	2019
+-   [Systematic descriptions of the Scleractinia family Negoporitidae](https://doi.org/10.17161/to.vi.15112)  
+    [R. C. Baron-Szabo (2021). *Treatise Online* no. 144: Part F, Revised, Volume 2, Chapter 15.]{.meta}
 
-Treatise Online no. 105: Part F, Revised, Volume 2, Chapter 13: [Systematic descriptions of the Scleractinia family Pachyphylliidae](https://doi.org/10.17161/to.v0i0.7551)	R. C. Baron-Szabo	Treatise - Article	2018
+-   [Systematic descriptions of the Scleractinia family Dendrophylliidae](https://doi.org/10.17161/to.v0i0.9825)  
+    [R. C. Baron-Szabo, Stephen D. Cairns (2019). *Treatise Online* no. 119: Part F, Revised, Volume 2, Chapter 14.]{.meta}
 
-Treatise Online no. 99: Part F, Revised, Volume 2, Chapter 12: [Systematic descriptions of the Scleractinia family Rhipidastraeidae](https://doi.org/10.17161/to.v0i0.6672)	R. C. Baron-Szabo	Treatise - Article	2017
+-   [Systematic descriptions of the Scleractinia family Pachyphylliidae](https://doi.org/10.17161/to.v0i0.7551)  
+    [R. C. Baron-Szabo (2018). *Treatise Online* no. 105: Part F, Revised, Volume 2, Chapter 13.]{.meta}
 
-Treatise Online no. 98: Part F, Revised, Volume 2, Chapter 11: [Systematic descriptions of the Scleractinia family Micrabaciidae](https://doi.org/10.17161/to.v0i0.6671)	R. C. Baron-Szabo, Stephen D. Cairns	Treatise - Article	2017
+-   [Systematic descriptions of the Scleractinia family Rhipidastraeidae](https://doi.org/10.17161/to.v0i0.6672)  
+    [R. C. Baron-Szabo (2017). *Treatise Online* no. 99: Part F, Revised, Volume 2, Chapter 12.]{.meta}
 
-Treatise Online no. 80: Part F, Volume 2, Chapter 10: [Systematic Descriptions of the Scleractinia Family Rhizangiidae](https://doi.org/10.17161/to.v0i0.6462) R. C. Baron-Szabo, S. D. Cairns	Treatise - Article	2016
+-   [Systematic descriptions of the Scleractinia family Micrabaciidae](https://doi.org/10.17161/to.v0i0.6671)  
+    [R. C. Baron-Szabo, Stephen D. Cairns (2017). *Treatise Online* no. 98: Part F, Revised, Volume 2, Chapter 11.]{.meta}
+
+-   [Systematic Descriptions of the Scleractinia Family Rhizangiidae](https://doi.org/10.17161/to.v0i0.6462)  
+    [R. C. Baron-Szabo, S. D. Cairns (2016). *Treatise Online* no. 80: Part F, Volume 2, Chapter 10.]{.meta}
+:::
 
 ### Online collections
 
-[Natural History Museum (UK) Data Portal](https://data.nhm.ac.uk/) - Only database to explore and download the Museum’s research and collections data.
-
-[Oxford University Museum Collections Online](https://oumnh.ox.ac.uk/collections-online#/search) - Museum’s specimen, object and archive collections.
-
-[Estonian National Geocollections Database](https://geoloogia.info/search) - Browse the museum's geocollections.
+-   [Natural History Museum (UK) Data Portal](https://data.nhm.ac.uk/): explore and download the Museum’s research and collections data.
+-   [Oxford University Museum of Natural History Collections Online](https://oumnh.ox.ac.uk/collections-online#/search): the Museum’s specimen, object and archive collections.
+-   [Estonian National Geocollections Database](https://geoloogia.info/search): browse Estonia’s geological collections.

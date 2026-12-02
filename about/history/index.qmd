@@ -3,6 +3,8 @@ title: "History of the Society"
 subtitle: "By Markus Aretz"
 ---
 
+::: {.prose}
+
 The roots of the society reach into the late 1960s. At that time, the country with the largest number of researchers in the field of fossil coelenterates was the Soviet Union. It might be unbelievable today, but the Second All Union Symposium on Fossil Corals of the USSR organized 1967 in Tallinn (now Estonia) was attended by 127 researchers, and only two of them were from a foreign country. During this meeting the decision was made to open the next meeting in 1971 to the international public.
 
 Hence, the First International Paleontological Symposium on the Study of Fossil Corals was organized on August 18th to 25th, 1971 in Novosibirsk, Russia. Thanks to the talents and networking of the Academician Boris Sergeevich Sokolov, and despite the political differences between the East and West, many coral researchers from Western countries could attend the meeting in Novosibirsk. According to several sources, most or all Western attendees met in a hall of Moscow Airport. From there they all took the same flight to Novosibirsk. We do not want to imagine the future of coral research and our society if anything had gone wrong on that flight.
@@ -11,22 +13,7 @@ The meeting in Novosibirsk was very successful and set the pace for the future i
 
 In Novosibirsk started also a very important tradition for the society's symposia: the society bell (see photo). The bell will ring twice during a symposium; at the opening ceremony to mark the start and during the closing ceremony to mark the end of the symposium. The name and year of the symposium is engraved on the bell, and it is one important task of the last symposium organizer to ship the bell to the next symposiums location.
 
-::: grid
-::: g-col-3
-
-:::
-
-::: g-col-6
-![](images/bell.jpg)
-
-The society bell at the Liège symposium in 2011. In the back Eddy Poty, a future Milne Edwards Medalist (2015).
-:::
-
-::: g-col-3
-
-:::
-
-:::
+![The society bell at the Liège symposium in 2011. In the back Eddy Poty, a future Milne Edwards Medalist (2015).](images/bell.jpg){.center-img width="60%" fig-alt="The brass society bell hanging from a wooden stand, with Eddy Poty speaking into a microphone beside it"}
 
 A very difficult task in Novosibirsk was to find a volunteer to organize the next international symposium in 1975. It was finally J.-P. Chevalier who accepted the task to organize it in Paris. This choice seemed to be somewhat natural, since the "Paris School of Coral Research" was at that time the second largest national group of coral researchers. Some present at the banquet, where J.-P. Chevalier accepted the task, will also talk about a very festive atmosphere, so typical for meetings of the fossil coral researchers, which helped to reduce the concerns of the future symposium organizer.
 
@@ -38,11 +25,11 @@ The Second International Symposium on Fossil Corals and Coral Reefs was held in 
 
 You would say that in Paris everything was fine, but this meeting also reminded us that politics can become dominant, and colleagues from several countries were not allowed to attend the symposium. If you talk to different colleagues present in Paris, one may wonder if the conference banquet was organized in a splendid Castle outside of Paris or just a fine restaurant in the city center of Paris. But independent from the location, you will hear stories about splendid food and good French vines. Important for the society was also a change in the editorial team of the newsletter, which was for the next 4 years edited by Bill Oliver (Washington) and Jim Sorauf (Binghamton). They established a very effective system in putting to work the entire coral community. The workload was shared by numerous national correspondences collecting all kinds of news and information in their countries, and colleagues who collected the bibliographic information for specific taxonomic groups or topics (called bibliographers).
 
-If you look on the titles of the following symposia, you will see that it was always about more than fossil corals, and names as Fossil Cnidarians (Warsaw, 1979) or Fossil Cnidaria and Archaeocyathids and Stromatoporiods (Washington, 1983) have been used. The organization of the Warsaw symposium was successfully headed by Ewa Roniewicz and the choice of Warsaw clearly shows the principal idea behind the society -- enable scientific exchanges beyond political boundaries and try to bring people together. Hence in those times, the alternation between symposia in eastern and western countries was the best compromise to ensure that members of different national communities could meet, and it helped to circulate news, reprints and fossil material also to those unable to participate. After the Warsaw symposium Jerzy Fedorowski became president, and John Jell (Brisbane) took over the responsibility of newsletter editor for the following four years. The Washington symposium, organized by the coral group of the Smithsonian Museums headed by Bill Oliver, is so far the only symposium organized on the North American continent. After this symposium Klemens Oekentorp (Münster) became the editor of the newsletter.
+If you look on the titles of the following symposia, you will see that it was always about more than fossil corals, and names as Fossil Cnidarians (Warsaw, 1979) or Fossil Cnidaria and Archaeocyathids and Stromatoporoids (Washington, 1983) have been used. The organization of the Warsaw symposium was successfully headed by Ewa Roniewicz and the choice of Warsaw clearly shows the principal idea behind the society -- enable scientific exchanges beyond political boundaries and try to bring people together. Hence in those times, the alternation between symposia in eastern and western countries was the best compromise to ensure that members of different national communities could meet, and it helped to circulate news, reprints and fossil material also to those unable to participate. After the Warsaw symposium Jerzy Fedorowski became president, and John Jell (Brisbane) took over the responsibility of newsletter editor for the following four years. The Washington symposium, organized by the coral group of the Smithsonian Museums headed by Bill Oliver, is so far the only symposium organized on the North American continent. After this symposium Klemens Oekentorp (Münster) became the editor of the newsletter.
 
 The fifth symposium was organized not in 1987, but in 1988 for the first and only time in the southern hemisphere in Brisbane (Australia). The date was very convenient since it not only corresponded to the bi-centennial anniversary for Australia, but also offered the possibility to attend the IASFCP symposium and the ICRS congress. It was at this symposium that the name of the society was changed to International Association for Study of fossil Cnidaria and Porifera.
 
-Due to changes in the British university system in the late 1980's, the initial plan to organize the 1991 symposium in Newcastle-upon-Thyme as proposed by Colin Scrutton had to be cancelled. However, a German team led by Klemens Oekentorp stepped in. This can be seen as a lucky coincidence in the then changing political landscape. The 1991 symposium in Münster became not only the largest one (\>350 participants), but also one where many colleagues met for the first time after travel restrictions did not (almost) exist anymore.
+Due to changes in the British university system in the late 1980's, the initial plan to organize the 1991 symposium in Newcastle-upon-Tyne as proposed by Colin Scrutton had to be cancelled. However, a German team led by Klemens Oekentorp stepped in. This can be seen as a lucky coincidence in the then changing political landscape. The 1991 symposium in Münster became not only the largest one (\>350 participants), but also one where many colleagues met for the first time after travel restrictions did not (almost) exist anymore.
 
 The 7th symposium in 1995 was organized by Sergio Rodriguez in Madrid. You will hear stories about a colleague giving a talk in almost every session, or discussions with the police about throwing small stones when being bored during a fieldtrip. After this symposium the editorship of the newsletter changed after 12 years from Klemens Oekentrop to Bernard Hubmann (Graz). The 8th symposium in 1999 was organized for the first and only time in Asia by Kenji Mori in Sendai. Important for the society was the decision to use as official medium for communication the society's website and not the printed newsletter anymore. However, the printed newsletter was maintained and Klemens Oekentrop returned as its editor with the support of Stefan Schröder (Köln). The 9th symposium was organized in Graz by Bernard Hubmann. It took place in the middle of the 2003 European heat wave, which in many places recorded the then hottest summer for the last 450 years. However, this did not slow down the participants and many even heated scientific discussions took place. After this symposium, the editorship of the newsletter and the management of the website went to Xiangdong Wang (Nanjing) and Tomas Wrozolek (Katowice).
 
@@ -63,3 +50,5 @@ The success of the society has always been thanks to its members and many people
 ### Acknowledgements
 
 It would have been impossible to write this text without the many information, memories, stories and documents shared by different members with me over the last 2 decades -- may it be after a more formal request, or stories told with a glass of beer or wine in the speakers' hand. It would not be fair to try to provide names of all the sources here, since this list would undoubtedly be more incomplete than complete. I just want to thank everybody who in one way or another contributed to this text.
+
+:::

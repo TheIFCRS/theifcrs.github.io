@@ -2,24 +2,212 @@
 title: "Past Meetings"
 ---
 
-|  |  |
-|--------------------|----------------------------------------------------|
-| 2026 | **Online** - International ([5^th^ Early Career Researcher Symposium](ecr-symposium-2026/index.qmd)) |
-| 2025 | **Online** - International ([4^th^ Early Career Researcher Symposium](erc-symposium-2025.pdf)) |
-| 2024 | **Online** - Chengdu & Nanjing, China ([3^rd^ Early Career Researcher Symposium](erc-symposium-2024.pdf)) |
-| 2023 | **Chęciny, Poland** ([14^th^ International Symposium Fossil Coral and Reef Society](ifcrs-symposium-2023.pdf)) |
-| 2022 | **Online** - Erlangen, Germany ([2^nd^ Early Career Researcher Symposium](erc-symposium-2022.pdf)) |
-| 2021 | **Online** - Vigo, Spain & Vienna, Austria ([1^st^ Early Career Researcher Symposium](erc-symposium-2021.pdf)) |
-| 2019 | **Modena, Italy** ([13^th^ International Symposium on Fossil Cnidaria and Porifera]((https://www.13thfossilcnidaria.unimore.it))) |
-| 2015 | **Muscat, Oman** (12^th^ International Symposium on Fossil Cnidaria and Porifera) |
-| 2011 | **Liege, Belgium** (11^th^ International Symposium on Fossil Cnidaria and Porifera) |
-| 2007 | **St. Petersburg, Russia** (10^th^ International Symposium on Fossil Cnidaria and Porifera) |
-| 2003 | **Graz, Austria** (9^th^ International Symposium on Fossil Cnidaria and Porifera) |
-| 1999 | **Sendai, Japan** (8^th^ International Symposium on Fossil Cnidaria and Porifera) |
-| 1995 | **Madrid, Spain** (7^th^ International Symposium on Fossil Cnidaria and Porifera) |
-| 1991 | **Muenster, Germany** (6^th^ International Symposium on Fossil Cnidaria and Porifera) |
-| 1988 | **Brisbane, Australia** (5^th^ International Symposium on Fossil Cnidaria and Porifera) |
-| 1983 | **Washington, USA** (4^th^ International Symposium on Fossil Cnidaria and Porifera) |
-| 1979 | **Warsaw, Poland** (3^rd^ International Symposium on Fossil Cnidaria and Porifera) |
-| 1975 | **Paris, France** (2^nd^ International Symposium on Fossil Cnidaria and Porifera) |
-| 1971 | **Novosibirsk, Russia** (1^st^ International Symposium on Fossil Cnidaria and Porifera) |
+The Society has met since 1971, first as the International Association for the Study of Fossil Cnidaria and later under its present name. Laid out here like a measured section: the most recent meeting on top, the first at the base.
+
+::: {.strata-key}
+[International symposium]{.key-intl} [Early Career Researcher symposium (online)]{.key-ecr} [In preparation]{.key-next}
+:::
+
+:::: {.strata}
+
+::: {.stratum .upcoming}
+2027
+
+::::: {.stratum-body}
+[Toulouse, France]{.where}
+
+[15^th^ International Symposium of the International Fossil Coral and Reef Society — [details](../2027-international-meeting/index.qmd)]{.what}
+:::::
+:::
+
+::: {.stratum .ecr}
+2026
+
+::::: {.stratum-body}
+[Online]{.where} · International
+
+[[5^th^ Early Career Researcher Symposium](ecr-symposium-2026/index.qmd)]{.what}
+:::::
+:::
+
+::: {.stratum .ecr}
+2025
+
+::::: {.stratum-body}
+[Online]{.where} · International
+
+[[4^th^ Early Career Researcher Symposium](erc-symposium-2025.pdf)]{.what}
+:::::
+:::
+
+::: {.stratum .ecr}
+2024
+
+::::: {.stratum-body}
+[Online]{.where} · Chengdu & Nanjing, China
+
+[[3^rd^ Early Career Researcher Symposium](erc-symposium-2024.pdf)]{.what}
+:::::
+:::
+
+::: {.stratum}
+2023
+
+::::: {.stratum-body}
+[Chęciny, Poland]{.where}
+
+[[14^th^ International Symposium of the International Fossil Coral and Reef Society](ifcrs-symposium-2023.pdf)]{.what}
+:::::
+:::
+
+::: {.stratum .ecr}
+2022
+
+::::: {.stratum-body}
+[Online]{.where} · Erlangen, Germany
+
+[[2^nd^ Early Career Researcher Symposium](erc-symposium-2022.pdf)]{.what}
+:::::
+:::
+
+::: {.stratum .ecr}
+2021
+
+::::: {.stratum-body}
+[Online]{.where} · Vigo, Spain & Vienna, Austria
+
+[[1^st^ Early Career Researcher Symposium](erc-symposium-2021.pdf)]{.what}
+:::::
+:::
+
+::: {.stratum}
+2019
+
+::::: {.stratum-body}
+[Modena, Italy]{.where}
+
+[[13^th^ International Symposium on Fossil Cnidaria and Porifera](https://www.13thfossilcnidaria.unimore.it)]{.what}
+:::::
+:::
+
+::: {.stratum}
+2015
+
+::::: {.stratum-body}
+[Muscat, Oman]{.where}
+
+[12^th^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::: {.stratum}
+2011
+
+::::: {.stratum-body}
+[Liège, Belgium]{.where}
+
+[11^th^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::: {.stratum}
+2007
+
+::::: {.stratum-body}
+[St. Petersburg, Russia]{.where}
+
+[10^th^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::: {.stratum}
+2003
+
+::::: {.stratum-body}
+[Graz, Austria]{.where}
+
+[9^th^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::: {.stratum}
+1999
+
+::::: {.stratum-body}
+[Sendai, Japan]{.where}
+
+[8^th^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::: {.stratum}
+1995
+
+::::: {.stratum-body}
+[Madrid, Spain]{.where}
+
+[7^th^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::: {.stratum}
+1991
+
+::::: {.stratum-body}
+[Münster, Germany]{.where}
+
+[6^th^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::: {.stratum}
+1988
+
+::::: {.stratum-body}
+[Brisbane, Australia]{.where}
+
+[5^th^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::: {.stratum}
+1983
+
+::::: {.stratum-body}
+[Washington, USA]{.where}
+
+[4^th^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::: {.stratum}
+1979
+
+::::: {.stratum-body}
+[Warsaw, Poland]{.where}
+
+[3^rd^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::: {.stratum}
+1975
+
+::::: {.stratum-body}
+[Paris, France]{.where}
+
+[2^nd^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::: {.stratum}
+1971
+
+::::: {.stratum-body}
+[Novosibirsk, Russia]{.where}
+
+[1^st^ International Symposium on Fossil Cnidaria and Porifera]{.what}
+:::::
+:::
+
+::::

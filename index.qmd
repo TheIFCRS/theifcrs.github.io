@@ -2,7 +2,7 @@
 pagetitle: "The International Fossil Coral and Reef Society"
 listing:
   id: latest-news
-  contents: 
+  contents:
     - "news/event/"
     - "news/announcement/"
     - "news/obituary/"
@@ -17,31 +17,117 @@ listing:
   max-items: 6
   image-placeholder: _img/logo.png
 page-layout: full
+# Specimen plates are swapped in by script, so Quarto can't find them itself.
+resources:
+  - "_img/Frechastrea.jpeg"
+  - "_img/Dorlodotia.jpeg"
+  - "_img/Thamnopora.jpeg"
+  - "_img/Facosites.jpeg"
+  - "_img/Stromatoporoid.jpeg"
+  - "_img/Red_Sea_Pleistocene.jpg"
 ---
 
-::: {.panel .panel-light .hero-img}
+::: {.panel .panel-light}
+
+:::: {.hero}
+
+::::: {.hero-text}
 
 ::: {.title}
 The International Fossil Coral and Reef Society
 :::
 
 ::: {.lead}
-> The Society promotes and shares research on fossil corals, sponges, and reefs, and has done so for over fifty years.
+The Society promotes and shares research on fossil corals, sponges, and reefs, and has done so for over fifty years.
 :::
 
-The International Fossil Coral and Reef Society (IFCRS) was founded in the early 1970s under the name '**The International Association for the Study of Fossil Cnidaria and Sponges**'. 
+The International Fossil Coral and Reef Society (IFCRS) was founded in the early 1970s under the name '**The International Association for the Study of Fossil Cnidaria and Sponges**'.
 
-We host an international symposium every four years and an annual online Early Career Researcher symposium. 
+We host an international symposium every four years and an annual online Early Career Researcher symposium.
 
 We are an all-volunteer society and free to join. We have a long history of being welcoming, supportive, and friendly, and many of our members have made lifelong friends and colleagues through the Society.
 
-[Join the Society](about/membership/index.qmd){.brand-button} [Attend the 15^th^ International Symposium](meetings/2027-international-meeting/index.qmd){.brand-button} [Latest News](#latest-news){.brand-button}
+[Join the Society](about/membership/index.qmd){.brand-button} [Latest news](#news){.brand-button .quiet}
+
+:::::
+
+```{=html}
+<figure class="specimen" id="specimen">
+  <img src="_img/Frechastrea.jpeg" alt="Thin section of the coral Frechastrea, showing many star-shaped corallites packed together" width="717" height="1024">
+  <figcaption>
+    <span class="plate-no">Pl. 1</span>
+    <span class="genus">Frechastrea</span>
+    <span class="note">Rugose coral · Devonian · thin section</span>
+  </figcaption>
+</figure>
+<script>
+  // Show a different plate on each visit. The first entry is the one in the
+  // HTML above, so the page still has a specimen without JavaScript.
+  (function () {
+    var plates = [
+      ["Frechastrea.jpeg", "Frechastrea", "Rugose coral · Devonian · thin section", "Thin section of the coral Frechastrea, showing many star-shaped corallites packed together", "50% 50%", true],
+      ["Dorlodotia.jpeg", "Dorlodotia", "Rugose coral · Carboniferous · thin section", "Thin section of the coral Dorlodotia, showing rounded corallites with radiating septa", "50% 40%", true],
+      ["Thamnopora.jpeg", "Thamnopora", "Tabulate coral · Devonian", "Pale branching colonies of the tabulate coral Thamnopora in grey limestone", "40% 50%", true],
+      ["Facosites.jpeg", "Favosites", "Tabulate coral · Palaeozoic", "A fan-shaped colony of the tabulate coral Favosites with a centimetre scale bar", "45% 40%", true],
+      ["Stromatoporoid.jpeg", "Stromatoporoid", "Reef-building sponge · in outcrop", "A domed stromatoporoid with concentric growth bands, exposed in a rock face beside a scale bar", "45% 55%", false],
+      ["Red_Sea_Pleistocene.jpg", "Pleistocene reef corals", "Red Sea · in outcrop", "Fossil coral colonies weathering out of a Pleistocene reef terrace on the Red Sea coast", "45% 50%", false]
+    ];
+    var i = Math.floor(Math.random() * plates.length);
+    var p = plates[i];
+    var fig = document.getElementById("specimen");
+    if (!fig || i === 0) return;
+    var img = fig.querySelector("img");
+    img.removeAttribute("width");
+    img.removeAttribute("height");
+    img.src = "_img/" + p[0];
+    img.alt = p[3];
+    img.style.objectPosition = p[4];
+    fig.querySelector(".plate-no").textContent = "Pl. " + (i + 1);
+    fig.querySelector(".genus").textContent = p[1];
+    // Genus names are italic; informal names are not.
+    fig.querySelector(".genus").style.fontStyle = p[5] ? "italic" : "normal";
+    fig.querySelector(".note").textContent = p[2];
+  })();
+</script>
+```
+
+::::
 
 :::
 
-:::  {.panel}
+::: {.panel}
 
-# Latest News
+:::: {.next-meeting}
+
+::::: {}
+[Next symposium]{.kicker}
+
+## Toulouse, 6–8 September 2027
+
+The 15^th^ International Symposium, *Fossil Corals and Reefs – beyond boundaries*, will be held at the Observatoire Midi-Pyrénées, University of Toulouse, with field trips to the Montagne Noire, the Corbières and the Aquitaine Basin.
+
+[Symposium details](meetings/2027-international-meeting/index.qmd){.brand-button}
+:::::
+
+::::: {}
+```{=html}
+<dl>
+  <dt>1 Feb 2027</dt><dd>Registration opens</dd>
+  <dt>1 Mar 2027</dt><dd>Abstract submission opens</dd>
+  <dt>1 Jun 2027</dt><dd>Abstract and early-bird registration deadline</dd>
+  <dt>15 Jun 2027</dt><dd>Notification of oral and poster presentations</dd>
+  <dt>1 Aug 2027</dt><dd>Final scientific programme</dd>
+</dl>
+```
+:::::
+
+::::
+
+:::
+
+::: {.panel}
+
+# Latest News {#news}
 
 ::: {#latest-news}
 :::
