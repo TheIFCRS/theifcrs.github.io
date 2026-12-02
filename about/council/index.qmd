@@ -49,7 +49,7 @@ I am a professor at the University of Toulouse (France), where I teach palaeonto
 :::::: {.member-body}
 [Nadia Santodomingo]{.member-name}
 
-[Secretary · London, England]{.member-role}
+[Secretary · Frankfurt, Germany]{.member-role}
 
 <details>
 <summary>Biography</summary>

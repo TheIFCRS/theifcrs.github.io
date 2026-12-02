@@ -18,7 +18,7 @@
 
   /* One corner radius for the whole site: crisp, like a printed plate. */
   --radius: 2px;
-  --measure: 68ch;
+  --measure: 120ch;
 }
 
 /* ---------- Base ---------- */

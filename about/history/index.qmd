@@ -3,8 +3,6 @@ title: "History of the Society"
 subtitle: "By Markus Aretz"
 ---
 
-::: {.prose}
-
 The roots of the society reach into the late 1960s. At that time, the country with the largest number of researchers in the field of fossil coelenterates was the Soviet Union. It might be unbelievable today, but the Second All Union Symposium on Fossil Corals of the USSR organized 1967 in Tallinn (now Estonia) was attended by 127 researchers, and only two of them were from a foreign country. During this meeting the decision was made to open the next meeting in 1971 to the international public.
 
 Hence, the First International Paleontological Symposium on the Study of Fossil Corals was organized on August 18th to 25th, 1971 in Novosibirsk, Russia. Thanks to the talents and networking of the Academician Boris Sergeevich Sokolov, and despite the political differences between the East and West, many coral researchers from Western countries could attend the meeting in Novosibirsk. According to several sources, most or all Western attendees met in a hall of Moscow Airport. From there they all took the same flight to Novosibirsk. We do not want to imagine the future of coral research and our society if anything had gone wrong on that flight.
@@ -50,5 +48,3 @@ The success of the society has always been thanks to its members and many people
 ### Acknowledgements
 
 It would have been impossible to write this text without the many information, memories, stories and documents shared by different members with me over the last 2 decades -- may it be after a more formal request, or stories told with a glass of beer or wine in the speakers' hand. It would not be fair to try to provide names of all the sources here, since this list would undoubtedly be more incomplete than complete. I just want to thank everybody who in one way or another contributed to this text.
-
-:::
